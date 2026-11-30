@@ -79,9 +79,11 @@
 * `坂下・高城` [スーパーマン1人に頼らない組織へ。プロダクト連携グループが大切にするカルチャー](https://www.wantedly.com/companies/andpad/post_articles/1064865)
 * `坂下` [「つなぐだけじゃない」顧客の課題に踏み込む、システム連携コンサルタントとは。](https://www.wantedly.com/companies/andpad/post_articles/1064832)
 
-## ANDPAD Stellarc（アンドパッド・ステラーク）
-* `AI アーキテクト新見` [自動車、コンサル、AI創薬からアンドパッドに。](https://www.wantedly.com/companies/andpad/post_articles/1014911) 
-
+## mid-career recruitment
+* `HR中野` [人の成長が、組織を動かす。アンドパッドで見た“人事の進化”](https://www.wantedly.com/companies/andpad/post_articles/1042721)
+## new graduate recruitment
+* `2027年卒内定式レポート` [【アンドパッド 2027年卒内定式レポート】「AI時代にどう機会に立つか」——過去最多の仲間とグループ合同で描く未来](https://www.wantedly.com/companies/andpad/post_articles/1102823)
+* `2026年卒内定式レポート` [【アンドパッド 2026年卒内定式レポート】AI×建設の未来を担う次世代リーダー5名の決意](https://www.wantedly.com/companies/andpad/post_articles/1026894)
 ## Recruting
 * `HR中野` [人の成長が、組織を動かす。アンドパッドで見た“人事の進化”](https://www.wantedly.com/companies/andpad/post_articles/1042721)
 
